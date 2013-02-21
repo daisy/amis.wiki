@@ -1,0 +1,44 @@
+This is the configuration of the primary AMIS development machines
+
+= Installed software = 
+
+ * Windows XP (SP3) running under OS X Parallels
+ * IE 7
+ * Visual Studio 2005 SP1
+ * UltraEdit (optional but highly recommended; required for creating unicode language packs)
+ * [http://www.microsoft.com/downloads/details.aspx?FamilyID=86cf7fa2-e953-475c-abde-f016e4f7b61a&DisplayLang=en Direct X 9 SDK April 2007] ('''not''' November 2008)
+ * [http://www.microsoft.com/downloads/details.aspx?FamilyId=0BAF2B35-C656-4969-ACE8-E4C0C0716ADB&displaylang=en MS Platform SDK windows server 2003 R2]
+ * [http://the.earth.li/~sgtatham/putty/latest/x86/putty.zip putty]
+ * [http://www.tortoisecvs.org/download.shtml tortoise cvs] and [http://tortoisesvn.net/downloads tortoise svn]
+ * [http://nsis.sourceforge.net/Download nsis] and the following plug-ins:
+  * [http://nsis.sourceforge.net/Inetc_plug-in inetc]
+  * [http://nsis.sourceforge.net/AccessControl_plug-in access control]
+  * [http://nsis.sourceforge.net/Registry_plug-in registry]
+  * [http://nsis.sourceforge.net/GetVersion_(Windows)_plug-in get version]
+  * [http://nsis.sourceforge.net/LogEx_plug-in log ex]
+  * [http://nsis.sourceforge.net/ExecDos_plug-in exec doc]
+ * [http://www.activestate.com/activeperl/ perl]
+ * LibXML for Perl 
+{{{
+ppm install http://theoryx5.uwinnipeg.ca/ppms/XML-LibXML.ppd
+}}}
+
+
+= Visual Studio directories =
+
+Tools->Options->Projects and Solutions->VC++ Directories
+
+== Include files ==
+ 
+ * C:\devel\SDL-1.2.13\include
+ * C:\Program Files\Microsoft Platform SDK for Windows Server 2003 R2\Include
+ * C:\Program Files\Microsoft DirectX SDK (April 2007)\Include 
+
+== Library files ==
+ 
+ * C:\devel\SDL-1.2.13\lib
+ * C:\Program Files\Microsoft Platform SDK for Windows Server 2003 R2\Lib
+ * C:\Program Files\Microsoft DirectX SDK (April 2007)\Lib\x86
+
+
+

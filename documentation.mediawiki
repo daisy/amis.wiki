@@ -1,0 +1,196 @@
+This is a draft of AMIS source code documentation, organized by folder.
+
+Points of interest:
+ * [#bin bin]
+ * [#installer installer]
+ * [#lib lib]
+ * [#AmisCore AmisCore]
+ * [#AmisGuiMFC2 AmisGuiMFC2]
+ * [#DefaultLangpack DefaultLangpack]
+ * [#VC8 VC8]
+
+
+Root: [https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis /amisapp/trunk/amis]
+
+[[span(id=bin, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin ./bin/]''')]][[BR]]
+build output for exe and dll files.  automated batch files that are part of the build process live here too.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings ./bin/settings/]'''[[BR]]
+stubs for settings, language packs, bookmarks.  these files and subfolders get copied to c:\documents and settings\all users\application data\amis\settings, which is the folder used by AMIS in practice
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/bmk ./bin/settings/bmk/]'''[[BR]]
+empty initial bookmarks directory
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/clean_settings_for_the_installer ./bin/settings/clean_settings_for_the_installer/]'''[[BR]]
+style, preference, and history files with default settings
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/clean_settings_for_the_installer/customStyles ./bin/settings/clean_settings_for_the_installer/customStyles/]'''[[BR]]
+page styles folder (required to be saved "clean" because they get renamed during installation)
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/css ./bin/settings/css/]'''[[BR]]
+stylesheets for font size adjustments and page styles
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/css/customStyles ./bin/settings/css/customStyles/]'''[[BR]]
+stylesheets that modify how the page looks
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/css/font/ ./bin/settings/css/font/]'''[[BR]]
+stylesheets that enlarge the font, ordered from smallest to largest
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/css/font/ie8/ ./bin/settings/css/font/ie8/]'''[[BR]]
+versions of the font stylesheets for IE8
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/img ./bin/settings/img/]'''[[BR]]
+icons
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/img/basicToolbar ./bin/settings/img/basicToolbar/]'''[[BR]]
+icons for the basic toolbar
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/img/defaultToolbar ./bin/settings/img/defaultToolbar/]'''[[BR]]
+icons for the default toolbar
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/settings/lang ./bin/settings/lang/]'''[[BR]]
+language packs directory
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/xslt ./bin/xslt/]'''[[BR]]
+xslt files for transforming dtbook XML to HTML
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/xslt/dtbook ./bin/xslt/dtbook/]'''[[BR]]
+xslt files for transforming dtbook XML to HTML
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/bin/xslt/l10n ./bin/xslt/l10n/]'''[[BR]]
+xslt files required by other xslt files
+
+[[span(id=installer, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/installer/ ./installer/]''')]][[BR]]
+the installer scripts
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/installer/main ./installer/main/]'''[[BR]]
+the installer scripts
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/jaws_scripts ./jaws_scripts/]'''[[BR]]
+jaws scripts
+
+[[span(id=lib, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/lib/ ./lib/]''')]][[BR]]
+lib files get built and copied to here.  also, dependency lib files live here.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/logo ./logo/]'''[[BR]]
+files related to the AMIS logo
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src ./src/]'''[[BR]]
+c++ source code for AMIS
+
+[[span(id=AmisCore, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/ ./src/AmisCore]''')]][[BR]]
+backend library for opening books and parsing data
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/include ./src/AmisCore/include/]'''[[BR]]
+header files for !AmisCore, organized into the same directory structure as in the parallel '''src''' directory
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src ./src/AmisCore/src/]'''[[BR]]
+code files for !AmisCore
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src/dtb ./src/AmisCore/src/dtb/]'''[[BR]]
+dtb processing, such as objects to represent the book and its navigation structure
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src/dtb/nav ./src/AmisCore/src/dtb/nav/]'''[[BR]]
+navigation (NCC/NCX) file processing, such as parsing the file contents and creating an internal navigation structure
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src/dtb/smil ./src/AmisCore/src/dtb/smil/]'''[[BR]]
+smil file processing.  in practice, these aren't used, because AMIS uses Ambulant.  these are legacy files.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src/io ./src/AmisCore/src/io/]'''[[BR]]
+generalized file input/output
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/src/util ./src/AmisCore/src/util/]'''[[BR]]
+utilities (useful bits of code)
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisCore/testAmisCoreLinux ./src/AmisCore/testAmisCoreLinux/]'''[[BR]]
+outdated test project
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiCocoa ./src/AmisGuiCocoa/]'''[[BR]]
+old experiment
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiGtk ./src/AmisGuiGtk/]'''[[BR]]
+old experiment
+
+[[span(id=AmisGuiMFC2, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/ ./src/AmisGuiMFC2/]''')]][[BR]]
+all GUI files are in here (except for language packs)
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/include ./src/AmisGuiMFC2/include/]'''[[BR]]
+header files for the GUI, which follow the same directory structure as in the parallel '''src''' directory
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/res ./src/AmisGuiMFC2/res/]'''[[BR]]
+microsoft-default directory.  ignore it.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src ./src/AmisGuiMFC2/src/]'''[[BR]]
+source code for the GUI
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui ./src/AmisGuiMFC2/src/gui/]'''[[BR]]
+windows, views, dialogs, toolbars
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/dialogs ./src/AmisGuiMFC2/src/gui/dialogs/]'''[[BR]]
+dialog boxes
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/self-voicing ./src/AmisGuiMFC2/src/gui/self-voicing/]'''[[BR]]
+controls the self-voicing feature
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/self-voicing/datamodel ./src/AmisGuiMFC2/src/gui/self-voicing/datamodel/]'''[[BR]]
+datamodel behind the self-voicing feature.  a bit complicated.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/self-voicing/dialogs ./src/AmisGuiMFC2/src/gui/self-voicing/dialogs/]'''[[BR]]
+adds self-voicing to the dialog windows
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/self-voicing/directshow ./src/AmisGuiMFC2/src/gui/self-voicing/directshow/]'''[[BR]]
+independent audio engine for the self-voicing
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/sidebar ./src/AmisGuiMFC2/src/gui/sidebar/]'''[[BR]]
+the navigation sidebar
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/gui/toolbar ./src/AmisGuiMFC2/src/gui/toolbar/]'''[[BR]]
+the toolbars (basic and default)
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/io ./src/AmisGuiMFC2/src/io/]'''[[BR]]
+file input/output
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/AmisGuiMFC2/src/util ./src/AmisGuiMFC2/src/util/]'''[[BR]]
+utilities (useful bits of code)
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/CmdLineWin32 ./src/CmdLineWin32/]'''[[BR]]
+outdated test project
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DaisyTSM ./src/DaisyTSM/]'''[[BR]]
+audio timescale algorithm and directx plugin
+
+[[span(id=DefaultLangpack, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/ ./src/DefaultLangpack]''')]][[BR]]
+the u.s. english language pack that ships by default
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/AmisLangpack ./src/DefaultLangpack/AmisLangpack/]'''[[BR]]
+the visual studio project for the language pack. __it is important__ to note that we do not directly edit RC files; rather, they are generated based on a template as part of the [https://daisy-trac.cvsdude.com/lion DAISY Lion] (web-based translation system) generated output.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/AmisLangpack/res ./src/DefaultLangpack/AmisLangpack/res/]'''[[BR]]
+microsoft default directory.  ignore it.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/audio ./src/DefaultLangpack/audio/]'''[[BR]]
+audio versions of menu and dialog strings.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/help ./src/DefaultLangpack/help/]'''[[BR]]
+DAISY version of the user guide
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/help/img ./src/DefaultLangpack/help/img/]'''[[BR]]
+images that go with the user guide
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/help-unrecorded ./src/DefaultLangpack/help-unrecorded/]'''[[BR]]
+unrecorded version of the help document, good for translators to start with
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/help-unrecorded/img ./src/DefaultLangpack/help-unrecorded/img/]'''[[BR]]
+images that go with the unrecorded version of the help document
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/DefaultLangpack/shortcuts ./src/DefaultLangpack/shortcuts/]'''[[BR]]
+keyboard shortcuts DAISY book, generated by the DAISY Lion
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/PdtbIePlugin ./src/PdtbIePlugin/]'''[[BR]]
+IE plugin that feeds content to the browser window.  used for protected books and for DAISY 3 XML books.  note that the actual super-secret protected book handling code is not found here.  this is only a generic way to get content into the browser window in the aforementioned scenarios.  other scenarios (daisy 2.02, not protected) are loaded straight from disk and not fed through this mechanism.
+
+'''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/src/PyAmisCore ./src/PyAmisCore/]'''[[BR]]
+outdated experiment
+
+[[span(id=VC8, '''[https://daisy-trac.cvsdude.com/amis/browser/amisapp/trunk/amis/VC8/ ./VC8/]''')]][[BR]]
+the main visual studio solution file

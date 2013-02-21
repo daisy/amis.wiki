@@ -1,0 +1,61 @@
+[[TOC]]
+
+= Welcome ! =
+
+This is the development web site for the '''AMIS''' project.  It contains a bug tracker, roadmap, source code, etc.  End-users are advised to go to [http://daisy.org/amis our site at daisy.org] for practical information about downloading and using AMIS.
+
+== What is AMIS ? ==
+
+AMIS is talking book playback software, written in C++, that plays DAISY 2.02 and ANSI/ Z39.86-2005 ("DAISY 3") books.  Read the [wiki:Features#Features feature list here].
+
+
+AMIS is free and [http://www.opensource.org/docs/definition.php Open-Source] software, released under ([http://www.gnu.org/copyleft/lesser.html LGPL]). This project incorporates some GPL third-party software, so if you are interested in using all or part of AMIS in a closed-source environment, please contact us first to find out what you must do to respect the licensing terms of these third-party components.
+
+
+AMIS is actively developed and maintained by the [http://www.daisy.org DAISY Consortium].  [mailto:amis@daisy.org Contact us] about this project.
+
+
+== What is DAISY? ==
+
+{{{
+#!html
+<img src="http://marisademeglio.com/temp/daisy-logo.png" width="112" height="100"
+ title="DAISY logo" style="float:left;margin-right:1em;"/>
+}}}
+
+'''DAISY''' ('''D'''igital '''A'''ccessible '''I'''nformation '''SY'''stem) is an open standard for accessible electronic multimedia.
+
+The [http://daisy.org DAISY Consortium] is a worldwide body of like-minded organizations collaborating to develop the standards and to implement strategies for the production, exchange and use of next-generation Digital Talking Books (DTB) aimed at people who are blind, visually-impaired, or otherwise print-disabled (e.g. dyslexic).
+
+The DAISY Consortium is a non-profit organization.
+
+
+== Current Status ==
+
+[http://daisy.org/amis/ AMIS 3.1] was released December 19, 2009.  
+
+== Feedback ==
+
+We welcome your feedback.  Please use the [http://www.daisy.org/forums/amis AMIS forum] to discuss everything from bug reports to feature suggestions, or just to share how you're using AMIS.
+
+== Other Documents ==
+
+ * [http://www.daisy.org/amis Download AMIS]
+ * Read the [http://daisy.org/amis/faq FAQ]
+ * Read how to [wiki:CustomizeAmis customize AMIS].
+ * Read how to [wiki:Bmks edit your bookmarks].
+ * Here is a list of [wiki:Limitations known limitations] in AMIS.
+ 
+=== Documents aimed at developers ===
+
+ * Read how to [wiki:BuildingAmis build AMIS].
+ * Read how to [wiki:"Creating a Language Pack" create a language pack].
+ * Read how to [wiki:CreateAmisInstaller create the installer].
+ * Read about features related [wiki:ScreenReaders screen reader support].
+ * See all the [wiki:Commands commands] in AMIS.
+ 
+
+----
+
+AMIS developers use [http://www.deltopia.com/ Delta Walker] and [http://www.versionsapp.com Versions].
+
