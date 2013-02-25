@@ -48,5 +48,5 @@
 * Reset the highlight colors to their defaults: `ID_AMIS_RESET_HIGHLIGHT_COLORS`
 * Turn on or off the book audio: `ID_AMIS_TOGGLE_AUDIO_CONTENT_PLAYBACK`
 * Load the help book: `ID_AMIS_SHOW_HELP_CONTENTS`
-* ID_AMIS_DECREASE_TTS_VOLUME
-* ID_AMIS_INCREASE_TTS_VOLUME
+* Decrease TTS Volume : `ID_AMIS_DECREASE_TTS_VOLUME`
+* Increase TTS Volume: `ID_AMIS_INCREASE_TTS_VOLUME`
