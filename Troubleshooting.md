@@ -7,8 +7,8 @@ It is possible that your problem is addressed in the [FAQ](http://daisy.org/amis
 
 ## Rule out these conflicts 
 
-* [Nokia PC Suite conflict](Limitations#NokiaPCSuiteconflict)
-* [SAPI TTS conflict](Limitations#SAPIconflict)
+* [Nokia PC Suite conflict](Limitations#wiki-Nokia_PC_Suite_conflict)
+* [SAPI TTS conflict](Limitations#sapi-conflict)
  
 ## Run AMIS in different modes 
 
