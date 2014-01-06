@@ -19,8 +19,9 @@
 
 ## Steps 
  
-1. From the source code of AMIS, open `/amis/trunk/amis/installer/main/setup-amis3.nsi`
-2. Edit these lines so they are specific to your machine:
+1. Generate an NSI file: https://github.com/daisy-consortium/amis/blob/master/trunk/amis/installer/README
+2. From the source code of AMIS, open `/amis/trunk/amis/installer/main/setup-amis3.nsi`
+3. Edit these lines so they are specific to your machine:
 
     ;this is the path to your windows system 32 directory
     !define WIN32_DIR "c:\windows\system32"
