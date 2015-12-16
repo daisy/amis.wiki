@@ -101,17 +101,7 @@ This step converts the file from UTF-8 to UTF-16 Little Endian with CR, LF.  Thi
 4. Verify that the language pack works by starting AMIS and changing the language setting in File->Preferences.  
 
 # Making an installer 
-1. Prepare the following information:
- * HELP_TEXT_FILE = name of the text document in the DAISY-formatted Help book.  Might be something like "amis.html". 
- * LANG_ID = see above
- * FORMAL_LANG_NAME = see above.  In this case,  adjust to be only ASCII 0-9, a-z characters.
- * WORD_FOR_CONTRAST = If the language uses a Latin script, write the translation for the word "contrast", as in "color contrast".  There is a list of words in amis/trunk/langpacks/words_for_contrast.txt.  If there is no translation possible, use the english "contrast" instead.
-2. Call this script to create a custom AMIS installer  
-`make-amis-installer.bat LANG_ID FORMAL_LANG_NAME HELP_TEXT_FILE WORD_FOR_CONTRAST`
-3. Call this script to create the standalone language pack  
-`make-amis-langpack.bat LANG_ID "FORMAL_LANG_NAME" HELP_TEXT_FILE`  
-4. You should get two executables:
- * Setup-amis-FORMAL_LANG_NAME.exe : A complete AMIS installer with your new language set as the default
- * Setup-amis-langpack-FORMAL_LANG_NAME.exe : An add-on language pack for your language.
-5. Test and distribute
- 
+1. Add an entry to `/amis/amis/trunk/amis/installer/src/config.yaml`
+2. If you are working with a language for which the installer has been translated (see the `installer-data.xml` file in `/amis/amis/trunk/amis/installer/translations/LANGID`), add this language ID to the list in `config.yaml` at or around line 11.
+3. run `build_installer.py --langid=LANGID --nsis=False`. If you are running python from a windows machine, and you have the makensis executable installed there, you can omit `nsis=False` and the script will build the installers for you.
+4. If not, then from your windows machine, run `create-setup-exes.bat` to build the installer executables.
