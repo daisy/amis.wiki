@@ -2,8 +2,6 @@
 
 These are known issues and limitations of AMIS version 3.0
 
-[[TOC]]
-
 == Searching text in an online or networked book ==
 Text search not available for online books.  For online books, this is because of a lack of a package manifest for 2.02 books.  for local books, the book directory is searched for html files and this is assumed to be the textual content available for searching.  otherwise, we would have to process and sort a potentially large number of text references from the SMIL files.  
 
@@ -17,15 +15,15 @@ If you click the first page number of a chapter and start reading there, you can
 
 The ambulant log says:
 
-{{{
+```
 prevPhrase: goto_node(<audio id="rgn_aud_0011_0022">) 
 17:17:39 TRACE goto_next: time_node(par, <par id="rgn_par_0011_0001">) not active, starting after it
-}}}
+```
 
 Which means something like this:
 
 The document looks like
-{{{
+```
 <!-- chapter 5 --> 
 <par id="rgn_par_0011_0001">
     <text/> 
@@ -45,7 +43,7 @@ The document looks like
 
     </seq>
 </par>
-}}}
+```
 
 So you're at aud2 and you want to go to the previous phrase, which is calculated correctly as audio rgn_aud_0011_0022, but it won't play that because the container par is inactive. 
 
@@ -54,15 +52,15 @@ So you're at aud2 and you want to go to the previous phrase, which is calculated
 AMIS does not play section labels.  It just loads the section and starts playing it when you click on it.  If the label for a section is after the start of the section, then the section label will be heard only after the preceding content has played.  Example:
 
 Book layout:
-{{{
+```
 Page 14
 Section Three
 
 Phrases and paragraphs... et cetera.
-}}}
+```
 
 SMIL file:
-{{{
+```
 <smil>
   <seq>
     <par id="page_14">
@@ -74,10 +72,10 @@ SMIL file:
     ...
   </seq>
 </smil>
-}}}
+```
 
 NCX file:
-{{{
+```
 <ncx>
   ...
   <navPoint id="ID0EFKAE" playOrder="4">
@@ -89,7 +87,7 @@ NCX file:
   </navPoint> 
   ... 
 </ncx>
-}}}
+```
 
 When you choose "Section Three", you will hear "Page 14 first", and then "Section Three".
 
@@ -130,20 +128,20 @@ Compatibility Mode was created so that users who experience DirectX conflicts on
 
 == Problems with the Search for books dialog ==
 There are two known issues, both related to the threading and queuing of self-voicing:
- * Can't cancel search
- * After search is complete: need to press alt+tab to resume keyboard function
+* Can't cancel search
+* After search is complete: need to press alt+tab to resume keyboard function
 
- == Slow book loading ==
- Because self-voicing and book-loading are both in the main thread, self-voicing slows down load time for large books significantly.
+== Slow book loading ==
+Because self-voicing and book-loading are both in the main thread, self-voicing slows down load time for large books significantly.
 
 ==  Online books unstable ==
 Some instability has been observed with online books, especially when using restricted user accounts.
 
 == DAISY 3 display problems ==
 Known issues that can be solved by installing java: 
- * no images
- * raw xml text display
- * text displayed  but fontsize and styling disabled
+* no images
+* raw xml text display
+* text displayed  but fontsize and styling disabled
 
 == AMIS crashes after closing when no book was open ==
 This can be seen on certain systems.  Open AMIS, do not open a book, and close it.  It might crash.  If you want to reproduce this, be sure that AMIS is not automatically opening a book on startup (if it does: close that book and relaunch AMIS.  Then close AMIS and see if it crashes).
